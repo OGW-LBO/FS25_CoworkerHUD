@@ -30,9 +30,19 @@ Mods-Ordner legen:
 
 Auf einem Dedicated Server gehoert sie in dessen Mods-Ordner.
 
+## Beim Update
+
+Alte ZIP durch die neue ersetzen, Spiel neu starten - das war es. Ein
+neuer Spielstand ist nicht noetig, und verloren gehen kann nichts: Die
+Mod schreibt nichts in den Spielstand und hat keine Einstellungen.
+
+Im Mehrspieler die Datei auf dem Server austauschen, die Mitspieler
+bekommen sie beim naechsten Beitritt.
+
 ## Stand
 
-Version 1.1.2.0, gebaut gegen descVersion 116.
+Version 1.1.2.0, gebaut gegen descVersion 116. Damit wird FS25 1.25.1
+oder neuer vorausgesetzt.
 
 ## Discord
 
