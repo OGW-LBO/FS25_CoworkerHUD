@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="MHUD_empty" text="vide"/>
+        <text name="MHUD_load" text="Charge"/>
+        <text name="MHUD_helper" text="Assistant"/>
+        <text name="MHUD_follows" text="suit"/>
+        <text name="MHUD_damage" text="Dégâts"/>
+        <text name="MHUD_fullIn" text="plein dans %d min"/>
+        <text name="MHUD_emptyIn" text="vide dans %d min"/>
+        <text name="MHUD_settings" text="Coworker HUD"/>
+        <text name="MHUD_crew_title" text="Barre des coéquipiers"/>
+        <text name="MHUD_crew_tooltip" text="Affiche à côté de l'horloge ce que transportent les autres membres de la ferme"/>
+        <text name="MHUD_helpers_title" text="Assistants dans la barre"/>
+        <text name="MHUD_helpers_tooltip" text="Liste aussi les véhicules conduits par un assistant"/>
+        <text name="MHUD_followers_title" text="Suiveurs dans la barre"/>
+        <text name="MHUD_followers_tooltip" text="Liste aussi les véhicules qui suivent quelqu'un avec le mod Sur Ma Trace"/>
+        <text name="MHUD_maxLines_title" text="Lignes de la barre"/>
+        <text name="MHUD_maxLines_tooltip" text="Nombre maximal de lignes, le reste est compté à la fin"/>
+        <text name="MHUD_distance_title" text="Distance"/>
+        <text name="MHUD_distance_tooltip" text="Affiche après le nom la distance jusqu'au véhicule"/>
+        <text name="MHUD_remainingTime_title" text="Temps avant plein ou vide"/>
+        <text name="MHUD_remainingTime_tooltip" text="Estime d'après la dernière minute quand la cuve sera pleine ou vide"/>
+        <text name="MHUD_fuelAlert_title" text="Alerte carburant dans la barre"/>
+        <text name="MHUD_fuelAlert_tooltip" text="Signale les véhicules des autres dont le réservoir ne dépasse pas 10 pour cent"/>
+        <text name="MHUD_damageAlert_title" text="Alerte dégâts dans la barre"/>
+        <text name="MHUD_damageAlert_tooltip" text="Signale les attelages des autres à partir de 80 pour cent de dégâts"/>
+        <text name="MHUD_mass_title" text="Poids au compteur"/>
+        <text name="MHUD_mass_tooltip" text="Affiche le poids du véhicule et entre parenthèses celui de l'attelage"/>
+        <text name="MHUD_odometer_title" text="Kilométrage au compteur"/>
+        <text name="MHUD_odometer_tooltip" text="Affiche la distance totale parcourue par le véhicule"/>
+        <text name="MHUD_engineLoad_title" text="Charge moteur au compteur"/>
+        <text name="MHUD_engineLoad_tooltip" text="Affiche la charge du moteur en pour cent"/>
+        <text name="MHUD_tyrePressure_title" text="Pression des pneus au compteur"/>
+        <text name="MHUD_tyrePressure_tooltip" text="Affiche la pression des pneus réglée par le mod Sensation De Conduite"/>
+        <text name="MHUD_fuelLevel_title" text="Contenu du réservoir"/>
+        <text name="MHUD_fuelLevel_tooltip" text="Affiche au-dessus de la jauge ce qu'il reste dans le réservoir"/>
+        <text name="MHUD_consumption_title" text="Consommation dans le compteur"/>
+        <text name="MHUD_consumption_tooltip" text="Affiche la consommation calculée par le mod Farm Economy"/>
+        <text name="MHUD_beepVolume_title" text="Bip de réservoir bas"/>
+        <text name="MHUD_beepVolume_tooltip" text="Volume du double bip sous 10 pour cent, 0 le désactive"/>
+        <text name="MHUD_help_section" text="Coworker HUD"/>
+        <text name="MHUD_help_intro" text="Le mod affiche seulement ce que le jeu connaît déjà. Il fonctionne donc aussi sur serveur dédié et ne touche pas à la sauvegarde."/>
+        <text name="MHUD_help_top" text="Barre des coéquipiers (en haut)"/>
+        <text name="MHUD_help_topDesc" text="À gauche de l'horloge figure le chargement de tout l'attelage pour chaque personne qui travaille pour votre ferme, par exemple 'Blé 12 500 / 18 000 l (69%)'. Cela comprend tous les véhicules de la ferme, même conduits par un entrepreneur, et vos coéquipiers sur des machines empruntées. Les balles et palettes comptent aussi. Sans conteneur, un véhicule n'apparaît qu'en cas d'alerte."/>
+        <text name="MHUD_help_colors" text="Quand passe-t-on au rouge ?"/>
+        <text name="MHUD_help_colorsDesc" text="Un chargement à partir de 95 pour cent, car il est temps de vider. Semences, engrais, chaux, lisier, fumier et fourrage sous 15 pour cent, car il faut remplir. Carburant et dégâts n'apparaissent qu'à partir de 10 pour cent dans le réservoir ou de 80 pour cent de dégâts."/>
+        <text name="MHUD_help_time" text="Temps restant et distance"/>
+        <text name="MHUD_help_timeDesc" text="Le temps restant est estimé d'après la dernière minute et apparaît après environ 15 secondes de travail. Il disparaît quand le véhicule reste à l'arrêt. La distance est à vol d'oiseau, arrondie à 10 mètres."/>
+        <text name="MHUD_help_bar" text="Barre du véhicule (au compteur)"/>
+        <text name="MHUD_help_barDesc" text="L'icône du tracteur indique le poids du véhicule avec son propre chargement, entre parenthèses suit l'attelage. À côté se trouvent le kilométrage et la charge moteur. Le contenu du réservoir est affiché au-dessus de la jauge. Avec Farm Economy, sa consommation apparaît dans le cadran. Avec Sensation De Conduite, la pression des pneus s'ajoute pour les véhicules équipés d'un système de gonflage."/>
+        <text name="MHUD_help_fuel" text="Alerte carburant"/>
+        <text name="MHUD_help_fuelDesc" text="Quand le réservoir de votre véhicule passe sous 10 pour cent, un double bip retentit, puis toutes les 30 secondes jusqu'au ravitaillement. Cela ne concerne que votre véhicule et vous seul l'entendez."/>
+        <text name="MHUD_help_settings" text="Réglages"/>
+        <text name="MHUD_help_settingsDesc" text="Dans le menu du jeu, sous Réglages - Général, tout en bas dans la section 'Coworker HUD', chaque affichage peut être désactivé séparément. Les réglages ne valent que pour vous, chaque joueur a les siens."/>
+        <text name="MHUD_help_test" text="Mode test"/>
+        <text name="MHUD_help_testDesc" text="La commande console 'mhudTest' affiche aussi les véhicules libres de la ferme et votre propre attelage dans la barre, pour l'essayer sans autres joueurs. Saisissez-la à nouveau pour quitter le mode test."/>
+    </texts>
+</l10n>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="MHUD_empty" text="empty"/>
+        <text name="MHUD_load" text="Load"/>
+        <text name="MHUD_helper" text="Helper"/>
+        <text name="MHUD_follows" text="follows"/>
+        <text name="MHUD_damage" text="Damage"/>
+        <text name="MHUD_fullIn" text="full in %d min"/>
+        <text name="MHUD_emptyIn" text="empty in %d min"/>
+        <text name="MHUD_settings" text="Coworker HUD"/>
+        <text name="MHUD_crew_title" text="Coworker bar"/>
+        <text name="MHUD_crew_tooltip" text="Shows next to the clock what the others on your farm are hauling"/>
+        <text name="MHUD_helpers_title" text="Helpers in the bar"/>
+        <text name="MHUD_helpers_tooltip" text="Also lists vehicles driven by a helper"/>
+        <text name="MHUD_followers_title" text="Followers in the bar"/>
+        <text name="MHUD_followers_tooltip" text="Also lists vehicles that follow someone with the mod Trail Me"/>
+        <text name="MHUD_maxLines_title" text="Lines of the bar"/>
+        <text name="MHUD_maxLines_tooltip" text="The bar never gets more lines than this, the rest is counted at the end"/>
+        <text name="MHUD_distance_title" text="Distance"/>
+        <text name="MHUD_distance_tooltip" text="Shows behind the name how far away the vehicle is"/>
+        <text name="MHUD_remainingTime_title" text="Time until full or empty"/>
+        <text name="MHUD_remainingTime_tooltip" text="Estimates from the last minute when the tank is full or used up"/>
+        <text name="MHUD_fuelAlert_title" text="Fuel warning in the bar"/>
+        <text name="MHUD_fuelAlert_tooltip" text="Reports vehicles of the others with no more than 10 percent in the tank"/>
+        <text name="MHUD_damageAlert_title" text="Damage warning in the bar"/>
+        <text name="MHUD_damageAlert_tooltip" text="Reports combinations of the others from 80 percent damage"/>
+        <text name="MHUD_mass_title" text="Weight at the speedometer"/>
+        <text name="MHUD_mass_tooltip" text="Shows the weight of the vehicle and in brackets what is hitched up"/>
+        <text name="MHUD_odometer_title" text="Odometer at the speedometer"/>
+        <text name="MHUD_odometer_tooltip" text="Shows how far the vehicle has driven in total"/>
+        <text name="MHUD_engineLoad_title" text="Engine load at the speedometer"/>
+        <text name="MHUD_engineLoad_tooltip" text="Shows the load of the engine in percent"/>
+        <text name="MHUD_tyrePressure_title" text="Tyre pressure at the speedometer"/>
+        <text name="MHUD_tyrePressure_tooltip" text="Shows the tyre pressure controlled by the mod Driving Feel"/>
+        <text name="MHUD_fuelLevel_title" text="Tank content"/>
+        <text name="MHUD_fuelLevel_tooltip" text="Shows above the fuel bar how much is left in the tank"/>
+        <text name="MHUD_consumption_title" text="Consumption in the dial"/>
+        <text name="MHUD_consumption_tooltip" text="Shows the consumption calculated by the mod Farm Economy"/>
+        <text name="MHUD_beepVolume_title" text="Beep when the tank is low"/>
+        <text name="MHUD_beepVolume_tooltip" text="Volume of the double beep below 10 percent, 0 turns it off"/>
+        <text name="MHUD_help_section" text="Coworker HUD"/>
+        <text name="MHUD_help_intro" text="The mod only shows what the game already knows. That is why it works on a dedicated server as well and never touches your savegame."/>
+        <text name="MHUD_help_top" text="Coworker bar (top)"/>
+        <text name="MHUD_help_topDesc" text="To the left of the clock you see the load of the whole combination for everyone who works for your farm, for example 'Wheat 12,500 / 18,000 l (69%)'. That includes all vehicles of your farm, even with a contractor at the wheel, and your farm mates on borrowed machines. Bales and pallets count as well. Anyone without a tank or trailer only appears with a warning."/>
+        <text name="MHUD_help_colors" text="When does it turn red?"/>
+        <text name="MHUD_help_colorsDesc" text="A load from 95 percent, because then it is time to haul it away. Seed, fertilizer, lime, slurry, manure and feed below 15 percent, then they need a refill. Fuel and damage only appear once a tank is down to 10 percent or a combination has reached 80 percent damage."/>
+        <text name="MHUD_help_time" text="Remaining time and distance"/>
+        <text name="MHUD_help_timeDesc" text="The remaining time is estimated from the last minute and appears after about 15 seconds of work. It disappears again when somebody stands still for a while. The distance is as the crow flies, rounded to 10 metres."/>
+        <text name="MHUD_help_bar" text="Vehicle bar (at the speedometer)"/>
+        <text name="MHUD_help_barDesc" text="The tractor icon stands for the weight of the vehicle with its own load, in brackets follows what is hitched up. Next to it are odometer and engine load. The tank content is shown above the fuel bar. With Farm Economy installed, its consumption is shown in the dial. With Driving Feel installed, vehicles with a pressure system also show their tyre pressure."/>
+        <text name="MHUD_help_fuel" text="Low fuel warning"/>
+        <text name="MHUD_help_fuelDesc" text="When the tank of your vehicle drops below 10 percent, you hear a double beep, repeated every 30 seconds until you refuel. This only concerns your own vehicle and only you can hear it."/>
+        <text name="MHUD_help_settings" text="Settings"/>
+        <text name="MHUD_help_settingsDesc" text="In the game menu under Settings - General, at the very bottom in the section 'Coworker HUD', every display can be turned off separately. The settings only apply to you, every player has their own."/>
+        <text name="MHUD_help_test" text="Test mode"/>
+        <text name="MHUD_help_testDesc" text="The console command 'mhudTest' also shows unoccupied vehicles of the farm and your own combination in the bar, so you can try it without other players. Enter it again to turn the test mode off."/>
+    </texts>
+</l10n>

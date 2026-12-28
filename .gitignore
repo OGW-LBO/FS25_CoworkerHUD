@@ -1,5 +1,6 @@
-# Gebaute Archive - die haengen als Release an der Version
+# Alte Archive. Die aktuelle ZIP liegt im Repo, der Release-Workflow haengt sie unveraendert an
 *.zip
+!/FS25_CoworkerHUD.zip
 
 # Arbeitsdateien, die niemanden ausserhalb interessieren
 _icon_vorschau.png

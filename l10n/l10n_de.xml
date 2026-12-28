@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="MHUD_empty" text="leer"/>
+        <text name="MHUD_load" text="Last"/>
+        <text name="MHUD_helper" text="Helfer"/>
+        <text name="MHUD_follows" text="folgt"/>
+        <text name="MHUD_damage" text="Schaden"/>
+        <text name="MHUD_fullIn" text="voll in %d min"/>
+        <text name="MHUD_emptyIn" text="leer in %d min"/>
+        <text name="MHUD_settings" text="Coworker HUD"/>
+        <text name="MHUD_crew_title" text="Mitspieler-Leiste"/>
+        <text name="MHUD_crew_tooltip" text="Zeigt neben der Uhrzeit, was die anderen auf deinem Hof geladen haben"/>
+        <text name="MHUD_helpers_title" text="Helfer in der Leiste"/>
+        <text name="MHUD_helpers_tooltip" text="Führt auch Fahrzeuge auf, die ein Helfer fährt"/>
+        <text name="MHUD_followers_title" text="Folger in der Leiste"/>
+        <text name="MHUD_followers_tooltip" text="Führt auch Fahrzeuge auf, die mit der Mod Spurfolger jemandem hinterherfahren"/>
+        <text name="MHUD_maxLines_title" text="Zeilen der Leiste"/>
+        <text name="MHUD_maxLines_tooltip" text="So viele Zeilen darf die Leiste höchstens haben, der Rest steht als Zahl am Ende"/>
+        <text name="MHUD_distance_title" text="Entfernung"/>
+        <text name="MHUD_distance_tooltip" text="Zeigt hinter dem Namen, wie weit das Fahrzeug entfernt ist"/>
+        <text name="MHUD_remainingTime_title" text="Restzeit bis voll oder leer"/>
+        <text name="MHUD_remainingTime_tooltip" text="Schätzt aus der letzten Minute, wann der Behälter voll oder aufgebraucht ist"/>
+        <text name="MHUD_fuelAlert_title" text="Tankwarnung in der Leiste"/>
+        <text name="MHUD_fuelAlert_tooltip" text="Meldet Fahrzeuge der anderen, deren Tank bei höchstens 10 Prozent steht"/>
+        <text name="MHUD_damageAlert_title" text="Schadenswarnung in der Leiste"/>
+        <text name="MHUD_damageAlert_tooltip" text="Meldet Gespanne der anderen ab 80 Prozent Schaden"/>
+        <text name="MHUD_mass_title" text="Gewicht am Tacho"/>
+        <text name="MHUD_mass_tooltip" text="Zeigt das Gewicht des Fahrzeugs und in Klammern das Angehängte"/>
+        <text name="MHUD_odometer_title" text="Kilometerstand am Tacho"/>
+        <text name="MHUD_odometer_tooltip" text="Zeigt, wie weit das Fahrzeug insgesamt gefahren ist"/>
+        <text name="MHUD_engineLoad_title" text="Motorlast am Tacho"/>
+        <text name="MHUD_engineLoad_tooltip" text="Zeigt die Auslastung des Motors in Prozent"/>
+        <text name="MHUD_tyrePressure_title" text="Reifendruck am Tacho"/>
+        <text name="MHUD_tyrePressure_tooltip" text="Zeigt den Reifendruck, den die Mod Fahr-Gefühl regelt"/>
+        <text name="MHUD_fuelLevel_title" text="Tankinhalt"/>
+        <text name="MHUD_fuelLevel_tooltip" text="Zeigt über dem Tankbalken, wie viel noch im Tank ist"/>
+        <text name="MHUD_consumption_title" text="Verbrauch im Tacho"/>
+        <text name="MHUD_consumption_tooltip" text="Zeigt den Verbrauch, den die Mod Farm Economy berechnet"/>
+        <text name="MHUD_beepVolume_title" text="Warnton bei leerem Tank"/>
+        <text name="MHUD_beepVolume_tooltip" text="Lautstärke des Doppeltons unter 10 Prozent, 0 schaltet ihn ab"/>
+        <text name="MHUD_help_section" text="Coworker HUD"/>
+        <text name="MHUD_help_intro" text="Die Mod zeigt nur an, was im Spiel ohnehin vorliegt. Deshalb läuft sie auch auf einem Dedicated Server mit und fasst den Spielstand nicht an."/>
+        <text name="MHUD_help_top" text="Mitspieler-Leiste (oben)"/>
+        <text name="MHUD_help_topDesc" text="Links neben der Uhrzeit steht für jeden, der für deinen Hof unterwegs ist, die Ladung des ganzen Gespanns, zum Beispiel 'Weizen 12.500 / 18.000 l (69%)'. Dazu zählen alle Fahrzeuge deines Hofs, auch wenn ein Lohnunternehmer darauf sitzt, und deine Hofkollegen auf geliehenen Maschinen. Ballen und Paletten zählen mit. Wer keinen Behälter dranhat, taucht nur bei einer Warnung auf."/>
+        <text name="MHUD_help_colors" text="Wann wird es rot?"/>
+        <text name="MHUD_help_colorsDesc" text="Ladung ab 95 Prozent, denn dann wird es Zeit zum Abfahren. Saatgut, Dünger, Kalk, Gülle, Mist und Futter dagegen unter 15 Prozent, dann muss nachgefüllt werden. Diesel und Schaden stehen nur dann da, wenn ein Tank bei höchstens 10 Prozent oder ein Gespann ab 80 Prozent Schaden liegt."/>
+        <text name="MHUD_help_time" text="Restzeit und Entfernung"/>
+        <text name="MHUD_help_timeDesc" text="Die Restzeit wird aus der letzten Minute geschätzt und erscheint nach etwa 15 Sekunden Arbeit. Wendet jemand lange oder steht er, verschwindet sie wieder. Die Entfernung ist Luftlinie und auf 10 Meter gerundet."/>
+        <text name="MHUD_help_bar" text="Fahrzeug-Leiste (am Tacho)"/>
+        <text name="MHUD_help_barDesc" text="Das Traktor-Symbol steht für das Gewicht des Fahrzeugs samt eigener Ladung, in Klammern folgt das Angehängte. Daneben stehen Kilometerstand und Motorlast. Über dem Tankbalken siehst du den Tankinhalt. Läuft Farm Economy mit, steht dessen Verbrauch im Zifferblatt. Mit Fahr-Gefühl kommt bei Fahrzeugen mit Reifendruckanlage der Reifendruck dazu."/>
+        <text name="MHUD_help_fuel" text="Tankwarnung"/>
+        <text name="MHUD_help_fuelDesc" text="Fällt der Tank deines Fahrzeugs unter 10 Prozent, ertönt ein Doppelton und danach alle 30 Sekunden wieder, bis getankt ist. Das gilt nur für dein Fahrzeug, und nur du hörst es."/>
+        <text name="MHUD_help_settings" text="Einstellungen"/>
+        <text name="MHUD_help_settingsDesc" text="Im Spielmenü unter Einstellungen - Allgemein, ganz unten im Abschnitt 'Coworker HUD', lässt sich jede Anzeige einzeln abschalten. Die Einstellungen gelten nur für dich, jeder Mitspieler hat seine eigenen."/>
+        <text name="MHUD_help_test" text="Testmodus"/>
+        <text name="MHUD_help_testDesc" text="Der Konsolenbefehl 'mhudTest' zeigt auch unbesetzte Fahrzeuge des Hofs und das eigene Gespann in der Leiste. So lässt sie sich ohne Mitspieler ausprobieren. Noch einmal eingeben schaltet den Testmodus ab."/>
+    </texts>
+</l10n>

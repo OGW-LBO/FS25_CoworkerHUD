@@ -1,0 +1,51 @@
+# Legt fuer jede neue Version ein Release mit dem Tag "v<Version>" an und haengt die ZIP
+# aus dem Repository unveraendert an, also genau die getestete Datei. Startet bei jedem
+# Push auf main, veroeffentlicht aber nur, wenn docs/releases/<Version>.md vorhanden ist
+# und es zu dieser Version noch kein Release gibt.
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version pruefen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(grep -oP '<version>\K[^<]+' modDesc.xml)
+          echo "VERSION=${version}" >> "$GITHUB_ENV"
+          if [ ! -s "docs/releases/${version}.md" ]; then
+            echo "Kein Release-Text fuer ${version}, nichts zu tun."
+          elif gh release view "v${version}" > /dev/null 2>&1; then
+            echo "Release v${version} gibt es schon, nichts zu tun."
+          else
+            echo "PUBLISH=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: ZIP mit dem Quellstand vergleichen
+        if: env.PUBLISH == '1'
+        run: |
+          unzip -q -o FS25_CoworkerHUD.zip
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+
+      - name: Release anlegen
+        if: env.PUBLISH == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${VERSION}" FS25_CoworkerHUD.zip \
+            --target "${GITHUB_SHA}" \
+            --latest \
+            --title "Coworker HUD ${VERSION}" \
+            --notes-file "docs/releases/${VERSION}.md"
