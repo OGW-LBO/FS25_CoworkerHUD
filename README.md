@@ -25,6 +25,8 @@ Nutzt du auch meinen Spurfolger (FS25_TrailMe), steht in der Liste zusätzlich, 
 
 Die Mod zeigt bloß an. Sie schreibt nichts in den Spielstand und läuft auf Dedicated Servern, weil sie ausschließlich Werte liest, die ohnehin über die Leitung gehen.
 
+Das **Spielhandbuch** erklärt alles Schritt für Schritt mit Bildern und Tabellen: [im Browser ansehen](docs/handbuch/CoworkerHUD_Spielhandbuch.pdf) oder [als PDF herunterladen](https://github.com/OGW-LBO/FS25_CoworkerHUD/raw/main/docs/handbuch/CoworkerHUD_Spielhandbuch.pdf). In der heruntergeladenen Datei lässt sich das Inhaltsverzeichnis anklicken.
+
 ## Installation
 
 Die ZIP aus den [Releases](../../releases) herunterladen und in den
